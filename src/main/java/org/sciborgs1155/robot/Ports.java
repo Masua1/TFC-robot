@@ -1,0 +1,41 @@
+package org.sciborgs1155.robot;
+
+public final class Ports {
+  // TODO: Add and change all ports as needed.
+  public static final class OI {
+    public static final int OPERATOR = 0;
+    public static final int DRIVER = 1;
+  }
+
+  public static final class Drive {
+    public static final int CANANDGYRO = 20;
+    public static final int FRONT_LEFT_DRIVE = 11;
+    public static final int REAR_LEFT_DRIVE = 10;
+    public static final int FRONT_RIGHT_DRIVE = 12;
+    public static final int REAR_RIGHT_DRIVE = 13;
+
+    public static final int FRONT_LEFT_TURNING = 15;
+    public static final int REAR_LEFT_TURNING = 14;
+    public static final int FRONT_RIGHT_TURNING = 16;
+    public static final int REAR_RIGHT_TURNING = 17;
+  }
+
+  public static final class Shooter {
+    public static final int MOTOR1 = 50;
+    public static final int MOTOR2 = 51;
+  }
+  
+  public static final class  Pivot {
+    public static final int MOTOR1 = 52;
+    public static final int MOTOR2 = 53;
+  }
+
+  public static final class Intake{
+    public static final int MOTOR1 = 54;
+    public static final int MOTOR2 = 55;
+  }
+  
+  public static final class Feeder{
+    public static final int MOTOR = 56;
+  }
+}
